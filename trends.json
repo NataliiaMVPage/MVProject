@@ -1,10 +1,52 @@
 {
-    "updated_at": "2026-11-28T19:23:58.474830+00:00",
+    "updated_at": "2026-11-29T19:45:04.991000+00:00",
     "news": [
         {
-            "title": "Argentina's bid to stop Falklands oil drilling rejected",
-            "link": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
-            "published": "Sat, 28 Nov 2026 18:01:05 GMT",
+            "title": "Israeli leadership rivals discuss differences but no more talks planned, reports say",
+            "link": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss",
+            "published": "Sun, 29 Nov 2026 14:47:03 GMT",
+            "source": "BBC"
+        },
+        {
+            "title": "'They just kept killing': Ex-president's murder trial to re-open memories of violent drug war",
+            "link": "https://www.bbc.co.uk/news/articles/cqlym41jnezgo?at_medium=RSS&at_campaign=rss",
+            "published": "Sat, 28 Nov 2026 23:14:55 GMT",
+            "source": "BBC"
+        },
+        {
+            "title": "Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty",
+            "link": "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo?at_medium=RSS&at_campaign=rss",
+            "published": "Sun, 29 Nov 2026 02:17:31 GMT",
+            "source": "BBC"
+        },
+        {
+            "title": "Switzerland votes to ease strict arms export rules",
+            "link": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss",
+            "published": "Sun, 29 Nov 2026 14:09:46 GMT",
+            "source": "BBC"
+        },
+        {
+            "title": "About 2,000 migrants arrive in Crete by boat since Friday, Greek officials say",
+            "link": "https://www.bbc.co.uk/news/articles/c60rk0kgxklzo?at_medium=RSS&at_campaign=rss",
+            "published": "Sun, 29 Nov 2026 17:36:28 GMT",
+            "source": "BBC"
+        },
+        {
+            "title": "The Beach Boys co-founder Mike Love dies aged 85",
+            "link": "https://www.bbc.co.uk/news/articles/cw0k6n23453jo?at_medium=RSS&at_campaign=rss",
+            "published": "Sun, 29 Nov 2026 10:50:34 GMT",
+            "source": "BBC"
+        },
+        {
+            "title": "Los Angeles hit by magnitude 5.0 earthquake and multiple aftershocks",
+            "link": "https://www.bbc.co.uk/news/articles/cr8684v6p73wo?at_medium=RSS&at_campaign=rss",
+            "published": "Sun, 29 Nov 2026 02:00:28 GMT",
+            "source": "BBC"
+        },
+        {
+            "title": "Bondi Beach shooting hero awarded top bravery honour in Australia",
+            "link": "https://www.bbc.co.uk/news/articles/cmge320wven1o?at_medium=RSS&at_campaign=rss",
+            "published": "Sun, 29 Nov 2026 05:44:25 GMT",
             "source": "BBC"
         },
         {
@@ -14,51 +56,9 @@
             "source": "BBC"
         },
         {
-            "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
-            "link": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss",
-            "published": "Sat, 28 Nov 2026 10:34:58 GMT",
-            "source": "BBC"
-        },
-        {
-            "title": "OpenAI counter-sues Apple over alleged theft of trade secrets",
-            "link": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss",
-            "published": "Sat, 28 Nov 2026 11:35:34 GMT",
-            "source": "BBC"
-        },
-        {
-            "title": "Afghanistan explosion kills 10 students and injures more than 100, official says",
-            "link": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o?at_medium=RSS&at_campaign=rss",
-            "published": "Sat, 28 Nov 2026 14:10:01 GMT",
-            "source": "BBC"
-        },
-        {
-            "title": "Australian wrestler Bronson Reed dies aged 38, WWE says",
-            "link": "https://www.bbc.co.uk/news/articles/cvwy08g70ldko?at_medium=RSS&at_campaign=rss",
-            "published": "Sat, 28 Nov 2026 07:31:14 GMT",
-            "source": "BBC"
-        },
-        {
-            "title": "Spanish PM and rivals rally supporters in final pitch for votes",
-            "link": "https://www.bbc.co.uk/news/articles/c8wy5p4gdnwvo?at_medium=RSS&at_campaign=rss",
-            "published": "Fri, 27 Nov 2026 21:55:53 GMT",
-            "source": "BBC"
-        },
-        {
-            "title": "Eight killed in Peruvian military helicopter crash",
-            "link": "https://www.bbc.co.uk/news/articles/cwp9d85mlp88o?at_medium=RSS&at_campaign=rss",
-            "published": "Sat, 28 Nov 2026 04:19:16 GMT",
-            "source": "BBC"
-        },
-        {
-            "title": "'Poison seller' Kenneth Law apologises in court to the families of his victims",
-            "link": "https://www.bbc.co.uk/news/articles/cmx2898wq2qjo?at_medium=RSS&at_campaign=rss",
-            "published": "Sat, 28 Nov 2026 00:56:55 GMT",
-            "source": "BBC"
-        },
-        {
-            "title": "Turkish officials 'destroyed' pro-opposition TV channel, owner tells BBC",
-            "link": "https://www.bbc.co.uk/news/articles/cq36gk151xkdo?at_medium=RSS&at_campaign=rss",
-            "published": "Sat, 28 Nov 2026 04:13:45 GMT",
+            "title": "Macy's Thanksgiving Day Parade returns for 100th year after historic postponement",
+            "link": "https://www.bbc.co.uk/news/articles/cm62pnnv5q4po?at_medium=RSS&at_campaign=rss",
+            "published": "Sat, 28 Nov 2026 19:54:16 GMT",
             "source": "BBC"
         },
         {
@@ -122,63 +122,63 @@
             "source": "CNN"
         },
         {
-            "title": "UK pensions department confirms cyberattack",
-            "link": "https://www.dw.com/en/uk-pensions-department-confirms-cyberattack/a-80087224?maca=en-rss-en-top-1022-rdf",
-            "published": "2026-11-28T19:16:00Z",
+            "title": "Informer TV owner Vucicevic arrested: Has the reckoning with Serbia's pro-Vucic media machine begun?",
+            "link": "https://www.dw.com/en/informer-tv-owner-vucicevic-arrested-has-the-reckoning-with-serbia-s-pro-vucic-media-machine-begun/a-80074650?maca=en-rss-en-top-1022-rdf",
+            "published": "2026-11-29T19:14:00Z",
             "source": "DW (Germany)"
         },
         {
-            "title": "Afghanistan: Several killed in blast near middle school",
-            "link": "https://www.dw.com/en/afghanistan-several-killed-in-blast-near-middle-school/a-80084227?maca=en-rss-en-top-1022-rdf",
-            "published": "2026-11-28T17:35:00Z",
+            "title": "Pakistan confirms Saudi Arabia troop deployment under defense pact",
+            "link": "https://www.dw.com/en/pakistan-confirms-saudi-arabia-troop-deployment-under-defense-pact/a-80091629?maca=en-rss-en-top-1022-rdf",
+            "published": "2026-11-29T17:06:00Z",
             "source": "DW (Germany)"
         },
         {
-            "title": "Argentina loses bid to stop Falklands oil project, vows to continue",
-            "link": "https://www.dw.com/en/argentina-loses-bid-to-stop-falklands-oil-project-vows-to-continue/a-80086936?maca=en-rss-en-top-1022-rdf",
-            "published": "2026-11-28T17:28:00Z",
+            "title": "Israel: Eisenkot, Netanyahu hold 'unity government' talks",
+            "link": "https://www.dw.com/en/israel-eisenkot-netanyahu-hold-unity-government-talks/a-80090741?maca=en-rss-en-top-1022-rdf",
+            "published": "2026-11-29T15:39:00Z",
             "source": "DW (Germany)"
         },
         {
-            "title": "Albania: Clashes erupt at anti-government protest in Tirana",
-            "link": "https://www.dw.com/en/albania-clashes-erupt-at-anti-government-protest-in-tirana/a-80086581?maca=en-rss-en-top-1022-rdf",
-            "published": "2026-11-28T16:34:00Z",
+            "title": "Kurds in the Middle East: Does 2026 mark the end of all political hopes?",
+            "link": "https://www.dw.com/en/kurds-in-the-middle-east-does-2026-mark-the-end-of-all-political-hopes/a-80073867?maca=en-rss-en-top-1022-rdf",
+            "published": "2026-11-29T14:33:00Z",
             "source": "DW (Germany)"
         },
         {
-            "title": "Germany news: Leftist BSW rules out limiting ties with far-right AfD",
-            "link": "https://www.dw.com/en/germany-news-leftist-bsw-rules-out-limiting-ties-with-far-right-afd/live-80084280?maca=en-rss-en-top-1022-rdf",
-            "published": "2026-11-28T15:30:00Z",
+            "title": "Why are there so many systems for tracking inequality and deprivation?",
+            "link": "https://www.dw.com/en/why-are-there-so-many-systems-for-tracking-inequality-and-deprivation/a-80027986?maca=en-rss-en-top-1022-rdf",
+            "published": "2026-11-29T13:51:00Z",
             "source": "DW (Germany)"
         },
         {
-            "title": "AI-generated lawsuits flood German courts",
-            "link": "https://www.dw.com/en/ai-generated-lawsuits-flood-german-courts/a-80076247?maca=en-rss-en-top-1022-rdf",
-            "published": "2026-11-28T14:13:00Z",
+            "title": "Neutral Switzerland narrowly votes to ease weapons export rules",
+            "link": "https://www.dw.com/en/neutral-switzerland-narrowly-votes-to-ease-weapons-export-rules/a-80089598?maca=en-rss-en-top-1022-rdf",
+            "published": "2026-11-29T09:32:00Z",
             "source": "DW (Germany)"
         },
         {
-            "title": "Azerbaijan's opposition leader Ali Karimli: A year behind bars",
-            "link": "https://www.dw.com/en/azerbaijan-s-opposition-leader-ali-karimli-a-year-behind-bars/a-80036095?maca=en-rss-en-top-1022-rdf",
-            "published": "2026-11-28T12:52:00Z",
+            "title": "Germany news: Christmas tree fires prompt safety warning",
+            "link": "https://www.dw.com/en/germany-news-christmas-tree-fires-prompt-safety-warning/live-80084280?maca=en-rss-en-top-1022-rdf",
+            "published": "2026-11-29T08:34:00Z",
             "source": "DW (Germany)"
         },
         {
-            "title": "Ukraine's expertise comes in handy for international drone alliances",
-            "link": "https://www.dw.com/en/ukraine-s-expertise-comes-in-handy-for-international-drone-alliances/a-80075472?maca=en-rss-en-top-1022-rdf",
-            "published": "2026-11-28T12:52:00Z",
+            "title": "Polls close in Spain's snap election, as voters turn out in numbers",
+            "link": "https://www.dw.com/en/polls-close-in-spain-s-snap-election-as-voters-turn-out-in-numbers/live-80088854?maca=en-rss-en-top-1022-rdf",
+            "published": "2026-11-29T07:59:00Z",
             "source": "DW (Germany)"
         },
         {
-            "title": "AI data centers in space: Millions of satellites and so many unknowns",
-            "link": "https://www.dw.com/en/ai-data-centers-in-space-millions-of-satellites-and-so-many-unknowns/a-80080166?maca=en-rss-en-top-1022-rdf",
-            "published": "2026-11-28T12:09:00Z",
+            "title": "India, Denmark adopt five-year action plan to boost ties",
+            "link": "https://www.dw.com/en/india-denmark-adopt-five-year-action-plan-to-boost-ties/live-80083375?maca=en-rss-en-top-1022-rdf",
+            "published": "2026-11-29T06:15:00Z",
             "source": "DW (Germany)"
         },
         {
-            "title": "As Spain votes, what could change for Europe?",
-            "link": "https://www.dw.com/en/as-spain-votes-what-could-change-for-europe/a-80035381?maca=en-rss-en-top-1022-rdf",
-            "published": "2026-11-28T11:24:00Z",
+            "title": "Mike Love, Beach Boys co-founder, has died aged 85",
+            "link": "https://www.dw.com/en/mike-love-beach-boys-co-founder-has-died-aged-85/a-80089029?maca=en-rss-en-top-1022-rdf",
+            "published": "2026-11-29T06:06:00Z",
             "source": "DW (Germany)"
         }
     ]
