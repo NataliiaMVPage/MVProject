@@ -1,22 +1,52 @@
 {
-    "updated_at": "2026-12-24T18:07:10.289714+00:00",
+    "updated_at": "2026-12-25T18:08:42.033809+00:00",
     "news": [
         {
-            "title": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
-            "link": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
-            "published": "Thu, 24 Dec 2026 17:14:35 GMT",
+            "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
+            "link": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
+            "published": "Fri, 25 Dec 2026 13:03:48 GMT",
             "source": "BBC"
         },
         {
-            "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
-            "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
-            "published": "Thu, 24 Dec 2026 12:52:12 GMT",
+            "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
+            "link": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
+            "published": "Thu, 24 Dec 2026 20:56:02 GMT",
             "source": "BBC"
         },
         {
-            "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
-            "link": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
-            "published": "Thu, 24 Dec 2026 15:31:12 GMT",
+            "title": "China warns of global economic chaos over US chip law",
+            "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+            "published": "Fri, 25 Dec 2026 14:01:20 GMT",
+            "source": "BBC"
+        },
+        {
+            "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
+            "link": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+            "published": "Fri, 25 Dec 2026 17:30:13 GMT",
+            "source": "BBC"
+        },
+        {
+            "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
+            "link": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss",
+            "published": "Fri, 25 Dec 2026 16:09:00 GMT",
+            "source": "BBC"
+        },
+        {
+            "title": "Demand for cash jumps in Canada after cyber-attack warning",
+            "link": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
+            "published": "Thu, 24 Dec 2026 19:16:27 GMT",
+            "source": "BBC"
+        },
+        {
+            "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
+            "link": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss",
+            "published": "Fri, 25 Dec 2026 17:00:53 GMT",
+            "source": "BBC"
+        },
+        {
+            "title": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
+            "link": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss",
+            "published": "Fri, 25 Dec 2026 00:22:28 GMT",
             "source": "BBC"
         },
         {
@@ -26,39 +56,9 @@
             "source": "BBC"
         },
         {
-            "title": "Sale of Meta smart glasses banned in Netherlands",
-            "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
-            "published": "Thu, 24 Dec 2026 16:40:54 GMT",
-            "source": "BBC"
-        },
-        {
-            "title": "Nasa shares image of 'Christmas Tree' star cluster on holiday eve",
-            "link": "https://www.bbc.co.uk/news/articles/cr200g58l81yo?at_medium=RSS&at_campaign=rss",
-            "published": "Thu, 24 Dec 2026 14:22:48 GMT",
-            "source": "BBC"
-        },
-        {
-            "title": "Australian mainland set for first white Christmas in 20 years",
-            "link": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss",
-            "published": "Thu, 24 Dec 2026 11:29:05 GMT",
-            "source": "BBC"
-        },
-        {
-            "title": "Prominent Zimbabwean anti-sanctions activist shot dead in South Africa",
-            "link": "https://www.bbc.co.uk/news/articles/cw0779pndgngo?at_medium=RSS&at_campaign=rss",
-            "published": "Thu, 24 Dec 2026 12:35:23 GMT",
-            "source": "BBC"
-        },
-        {
-            "title": "Singapore bus driver shot dead by police after dramatic expressway chase",
-            "link": "https://www.bbc.co.uk/news/articles/ckq66lg6p7e0o?at_medium=RSS&at_campaign=rss",
-            "published": "Thu, 24 Dec 2026 04:06:39 GMT",
-            "source": "BBC"
-        },
-        {
-            "title": "US and China agree to extend trade truce by six months",
-            "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-            "published": "Thu, 24 Dec 2026 14:25:11 GMT",
+            "title": "DR Congo floods kill at least 115 in Kinshasa",
+            "link": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss",
+            "published": "Thu, 24 Dec 2026 23:14:26 GMT",
             "source": "BBC"
         },
         {
@@ -122,63 +122,63 @@
             "source": "CNN"
         },
         {
-            "title": "Why the AfD wants to unravel the COVID debate again",
-            "link": "https://www.dw.com/en/why-the-afd-wants-to-unravel-the-covid-debate-again/a-80291573?maca=en-rss-en-top-1022-rdf",
-            "published": "2026-12-24T16:05:00Z",
+            "title": "Sudan army says it repelled alleged RSF attacks from Ethiopia",
+            "link": "https://www.dw.com/en/sudan-army-says-it-repelled-alleged-rsf-attacks-from-ethiopia/a-80296295?maca=en-rss-en-top-1022-rdf",
+            "published": "2026-12-25T17:49:00Z",
             "source": "DW (Germany)"
         },
         {
-            "title": "Meta ordered to stop selling smart glasses in the Netherlands",
-            "link": "https://www.dw.com/en/meta-ordered-to-stop-selling-smart-glasses-in-the-netherlands/a-80292881?maca=en-rss-en-top-1022-rdf",
-            "published": "2026-12-24T15:06:00Z",
+            "title": "Steinmeier: German democracy 'stronger than some believe'",
+            "link": "https://www.dw.com/en/steinmeier-german-democracy-stronger-than-some-believe/a-80287059?maca=en-rss-en-top-1022-rdf",
+            "published": "2026-12-25T15:42:00Z",
             "source": "DW (Germany)"
         },
         {
-            "title": "India and Pakistan close 2026 with old rows, new accusations",
-            "link": "https://www.dw.com/en/india-and-pakistan-close-2026-with-old-rows-new-accusations/a-80292177?maca=en-rss-en-top-1022-rdf",
-            "published": "2026-12-24T12:56:00Z",
+            "title": "Finland downed suspected Russian cruise missile, Stubb says",
+            "link": "https://www.dw.com/en/finland-downed-suspected-russian-cruise-missile-stubb-says/a-80295962?maca=en-rss-en-top-1022-rdf",
+            "published": "2026-12-25T13:45:00Z",
             "source": "DW (Germany)"
         },
         {
-            "title": "Why Japan's LGBTQ+ campaigners see resistance as progress",
-            "link": "https://www.dw.com/en/why-japan-s-lgbtq-campaigners-see-resistance-as-progress/a-80292315?maca=en-rss-en-top-1022-rdf",
-            "published": "2026-12-24T12:55:00Z",
+            "title": "Bangladesh braces for possible return of ex-PM Sheikh Hasina",
+            "link": "https://www.dw.com/en/bangladesh-braces-for-possible-return-of-ex-pm-sheikh-hasina/a-80295739?maca=en-rss-en-top-1022-rdf",
+            "published": "2026-12-25T13:34:00Z",
             "source": "DW (Germany)"
         },
         {
-            "title": "Pakistan: Suicide bombing at funeral kills at least 27 people",
-            "link": "https://www.dw.com/en/pakistan-suicide-bombing-at-funeral-kills-at-least-27-people/a-80292052?maca=en-rss-en-top-1022-rdf",
-            "published": "2026-12-24T12:52:00Z",
+            "title": "Iran: Victims without justice one year after protests",
+            "link": "https://www.dw.com/en/iran-victims-without-justice-one-year-after-protests/a-80295560?maca=en-rss-en-top-1022-rdf",
+            "published": "2026-12-25T13:20:00Z",
             "source": "DW (Germany)"
         },
         {
-            "title": "Why are Iran's top universities slipping in the rankings?",
-            "link": "https://www.dw.com/en/why-are-iran-s-top-universities-slipping-in-the-rankings/a-80270011?maca=en-rss-en-top-1022-rdf",
-            "published": "2026-12-24T12:47:00Z",
+            "title": "Pope Leo XIV marks Christmas with AI warning, hope for peace",
+            "link": "https://www.dw.com/en/pope-leo-xiv-marks-christmas-with-ai-warning-hope-for-peace/a-80295623?maca=en-rss-en-top-1022-rdf",
+            "published": "2026-12-25T12:30:00Z",
             "source": "DW (Germany)"
         },
         {
-            "title": "Germany: Teenager 'trainsurfs' from Hamburg to Hanover",
-            "link": "https://www.dw.com/en/germany-teenager-trainsurfs-from-hamburg-to-hanover/a-80292050?maca=en-rss-en-top-1022-rdf",
-            "published": "2026-12-24T12:29:00Z",
+            "title": "Sydney records coldest Christmas in 14 years",
+            "link": "https://www.dw.com/en/sydney-records-coldest-christmas-in-14-years/a-80294177?maca=en-rss-en-top-1022-rdf",
+            "published": "2026-12-25T11:05:00Z",
             "source": "DW (Germany)"
         },
         {
-            "title": "Afghanistan claims retaliatory strikes on Pakistan",
-            "link": "https://www.dw.com/en/afghanistan-claims-retaliatory-strikes-on-pakistan/a-80290910?maca=en-rss-en-top-1022-rdf",
-            "published": "2026-12-24T10:38:00Z",
+            "title": "Georgia's surrogacy industry is booming, but at what cost?",
+            "link": "https://www.dw.com/en/georgia-s-surrogacy-industry-is-booming-but-at-what-cost/a-79629971?maca=en-rss-en-top-1022-rdf",
+            "published": "2026-12-25T10:51:00Z",
             "source": "DW (Germany)"
         },
         {
-            "title": "Ukraine war: Kyiv and European allies call for extending two-day truce",
-            "link": "https://www.dw.com/en/ukraine-war-kyiv-and-european-allies-call-for-extending-two-day-truce/live-80289926?maca=en-rss-en-top-1022-rdf",
-            "published": "2026-12-24T09:50:00Z",
+            "title": "Ukraine: Christmas ceasefire largely holding despite minor violations",
+            "link": "https://www.dw.com/en/ukraine-christmas-ceasefire-largely-holding-despite-minor-violations/live-80289926?maca=en-rss-en-top-1022-rdf",
+            "published": "2026-12-25T10:03:00Z",
             "source": "DW (Germany)"
         },
         {
-            "title": "India news: Dense fog descends over New Delhi",
-            "link": "https://www.dw.com/en/india-news-dense-fog-descends-over-new-delhi/live-80290669?maca=en-rss-en-top-1022-rdf",
-            "published": "2026-12-24T08:36:00Z",
+            "title": "Trump doesn't rule out US military action against Cuba",
+            "link": "https://www.dw.com/en/trump-doesn-t-rule-out-us-military-action-against-cuba/a-80293716?maca=en-rss-en-top-1022-rdf",
+            "published": "2026-12-25T04:29:00Z",
             "source": "DW (Germany)"
         }
     ]
